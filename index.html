@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTML5 Video Example</title>
+  <style>
+    /* Responsive video container */
+    .video-wrapper {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: #111;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="video-wrapper">
+   
+
+    <!-- HTML5 video player -->
+    <video controls poster="poster.jpg" preload="metadata">
+      <!-- Provide multiple formats for better browser support -->
+      <source src="it21046.mp4" type="video/mp4">
+      <!-- Captions / subtitles -->
+      <track kind="subtitles" srclang="en" label="English" src="captions.vtt" default>
+      <!-- Fallback content for very old browsers -->
+      Your browser does not support the HTML5 Video element.
+    </video>
+  </div>
+</body>
+</html>
